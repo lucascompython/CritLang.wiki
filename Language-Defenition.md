@@ -31,30 +31,28 @@ There isn't a lot yet 🥲
 Global functions and variables:
 
 ##### Math 
-Variables["Sqrt"] = new Func<object?[], object?>(Sqrt);
-Variables["Pow"] = new Func<object?[], object?>(Pow);
-PI -> float # returns PI
-Sqrt (num) -> float
-Pow (num, raiseNum) -> float
+PI -> float # returns PI <br>
+Sqrt (num) -> float <br>
+Pow (num, raiseNum) -> float 
 
 ##### Console 
-Write (*args) -> null # Writes to stdout
-WriteLine (*args) -> null # Writes to stdout with a "\n"
+Write (*args) -> null # Writes to stdout<br>
+WriteLine (*args) -> null # Writes to stdout with a "\n"<br>
 ReadLine (inputStr) -> string # Prompts the user for input in stdin
 
 ##### Array 
-Sum (arr) -> float # Return the sum of a given array
-Add (arr, value) -> null # Appends a given value to a given array
+Sum (arr) -> float # Return the sum of a given array<br>
+Add (arr, value) -> null # Appends a given value to a given array<br>
 Remove (arr, index) -> null # Removes a element from a given array with a given index
 
 ##### OS 
-ReadText (pathToFile) -> string # reads all text from a given file
+ReadText (pathToFile) -> string # reads all text from a given file<br>
 
 ##### Gerenal 
-Convert (variable, typeAsString) -> variable<typeAsString> # converts a variable to a given type
-Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds.
-CritVersion -> string # Returns the version of the language
-Split (arr, seperator) -> array # Splits a string into an array
+Convert (variable, typeAsString) -> variable<typeAsString> # converts a variable to a given type<br>
+Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds.<br>
+CritVersion -> string # Returns the version of the language<br>
+Split (arr, seperator) -> array # Splits a string into an array<br>
 Len (arr | string) -> int # Return the length of a string or array
 
 ## Operators
