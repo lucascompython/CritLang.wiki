@@ -73,7 +73,8 @@ All "normal" operators are supported.
 ## Things to know!
 Array indexing works as expected: `myArray[0]` will get the first element of the array.<br>
 If you try to assign a value to an element that **does not** exist in the array the value will be appended to the given array.<br>
-You can add things to a string and it will concatenate the string.
+You can add things to a string and it will concatenate the string.<br>
+You can put an `else` block after a `while` or `until` block. That `else` block will only run if the initial loop condition isn't met.
 
 ## Known bugs
 Sometimes for some reason semicolon are not needed.<br>
