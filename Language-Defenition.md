@@ -44,16 +44,18 @@ ReadLine (inputStr) -> string # Prompts the user for input in stdin
 Sum (arr) -> float # Return the sum of a given array<br>
 Add (arr, value) -> null # Appends a given value to a given array<br>
 Remove (arr, index) -> null # Removes a element from a given array with a given index
+Split (arr, seperator) -> array # Splits a string into an array<br>
+Len (arr | string) -> int # Return the length of a string or array
 
 ##### OS 
-ReadText (pathToFile) -> string # reads all text from a given file<br>
+ReadText (pathToFile) -> string # Reads all text from a given file<br>
+Time -> float # Return the Unix epoch
 
 ##### Geral 
 Convert (variable, typeAsString) -> variable<typeAsString> # converts a variable to a given type<br>
 Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds<br>
 CritVersion -> string # Returns the version of the language<br>
-Split (arr, seperator) -> array # Splits a string into an array<br>
-Len (arr | string) -> int # Return the length of a string or array
+Type (variable) -> # Returns the type of a given variable
 
 ## Operators
 All "normal" operators are supported.
