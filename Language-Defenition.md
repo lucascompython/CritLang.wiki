@@ -18,12 +18,12 @@ myFloat = 420.666; # float
 myArr = [69, "lorem ipsum", 420.666]; # the values inside of an array can be of any type
 ```
 ## Functions Calls
-It's as simple as putting the name of the function and passing the arguments separated by a comma. Example: 
-`myFunction(arg1, arg2)`<br>
+It's as simple as putting the name of the function and passing the arguments separated by a comma.<br>Example: 
+`myFunction(arg1, arg2)`.<br>
 Functions won't always return a value.
 
 ## Functions Declaration
-Declaring a functions is currently impossible 😞 <br>
+Declaring a functions is currently impossible 😞.<br>
 Still have no idea how to do that!
 
 ## Standard Library
@@ -48,9 +48,9 @@ Remove (arr, index) -> null # Removes a element from a given array with a given 
 ##### OS 
 ReadText (pathToFile) -> string # reads all text from a given file<br>
 
-##### Gerenal 
+##### Geral 
 Convert (variable, typeAsString) -> variable<typeAsString> # converts a variable to a given type<br>
-Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds.<br>
+Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds<br>
 CritVersion -> string # Returns the version of the language<br>
 Split (arr, seperator) -> array # Splits a string into an array<br>
 Len (arr | string) -> int # Return the length of a string or array
@@ -77,5 +77,4 @@ You can add things to a string and it will concatenate the string.<br>
 You can put an `else` block after a `while` or `until` block. That `else` block will only run if the initial loop condition isn't met.
 
 ## Known bugs
-Sometimes for some reason semicolon are not needed.<br>
-Big numbers might get truncated / broken.
+Sometimes for some reason semicolon are not needed.
