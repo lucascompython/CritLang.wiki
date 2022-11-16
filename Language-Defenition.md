@@ -27,7 +27,7 @@ Declaring a functions is currently impossible 😞.<br>
 Still have no idea how to do that!
 
 ## Standard Library
-There isn't a lot yet 🥲 
+There isn't a lot yet    
 Global functions and variables:
 
 ##### Math 
@@ -51,7 +51,7 @@ Len (arr | string) -> int # Return the length of a string or array
 ReadText (pathToFile) -> string # Reads all text from a given file<br>
 Time -> float # Return the Unix epoch
 
-##### Geral 
+##### General
 Convert (variable, typeAsString) -> variable<typeAsString> # converts a variable to a given type<br>
 Delay (mills) -> null # Delays the execution of the program by any given time in milliseconds<br>
 CritVersion -> string # Returns the version of the language<br>
