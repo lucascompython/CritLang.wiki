@@ -5,17 +5,18 @@ No parenthesis are needed for the logic but a block is. This applies for the fol
 * until # same as while but with the logic reversed
 
 ## Comments
-Use # for single line comments.
-Multi line comments are coming soon.
+Use # for single line comments.  
+For multi line comments use /* and */.
 
 ## Declaring Variables & Types
 The language is dynamic so no need for inferring types and no need for declaration keywords.
-There are currently 4 types.
+There are currently 5 types.
 ```rust
 myInt = 69; # int
 myStr = "lorem ipsum"; # string you can also use ''
 myFloat = 420.666; # float
 myArr = [69, "lorem ipsum", 420.666]; # the values inside of an array can be of any type
+myDict = {"name": "Obama", "age": 69, "height": 1.79} # the keys must be string and the values can be of any type
 ```
 ## Functions Calls
 It's as simple as putting the name of the function and passing the arguments separated by a comma.<br>Example: 
@@ -79,4 +80,4 @@ You can add things to a string and it will concatenate the string.<br>
 You can put an `else` block after a `while` or `until` block. That `else` block will only run if the initial loop condition isn't met.
 
 ## Known bugs
-Sometimes for some reason semicolon are not needed.
+[Here](https://github.com/lucascompython/CritLang#known-bugs)
